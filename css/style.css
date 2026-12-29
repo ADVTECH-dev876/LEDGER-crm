@@ -1,0 +1,9 @@
+:root{--ink:#172b3a;--teal:#0b6e69;--paper:#f3f6f6}
+body{background:var(--paper);color:var(--ink)}
+.navbar{background:var(--ink)}
+.btn-primary{--bs-btn-bg:var(--teal);--bs-btn-border-color:var(--teal);--bs-btn-hover-bg:#085450;--bs-btn-hover-border-color:#085450;--bs-btn-active-bg:#085450}
+.login{max-width:360px;margin:10vh auto;padding:1rem}
+.panel{background:#fff;border:1px solid #d5e0e0;border-radius:6px;padding:1rem}
+.figure{font-size:1.6rem;font-weight:700;font-variant-numeric:tabular-nums}
+.pipeline{display:flex;gap:.75rem;overflow-x:auto;align-items:flex-start}
+.stage{flex:0 0 230px;border-top:4px solid var(--teal)}
